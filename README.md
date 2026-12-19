@@ -62,4 +62,4 @@ python -m pytest -v tests/
 | `DB_USER`     | Пользователь БД (должен совпадать с `POSTGRES_USER`)  | <нет>
 | `DB_PASSWORD` | Пароль от БД (должен совпадать с `POSTGRES_PASSWORD`) | <нет>
 | `DB_PORT`     | Порт, который прослушивает БД                         | 5432
-| `DB_NAME`     | Имя БД (должен совпадать с `POSTGRES_DB`)             | <нет>
+| `DB_NAME`     | Имя БД (должен совпадать с `POSTGRES_DB`)             | <нет>Testing regression workflow
